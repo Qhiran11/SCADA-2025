@@ -1,5 +1,5 @@
 ---
-title: "SCADA 2025: Sistem Robot Sepak Bola Beroda 3-Omni-Wheel, Vision PID & BaseStation .NET 8 (KRSBI)"
+title: "SCADA 2025: Sistem Robot Sepak Bola Beroda 3-Omni-Wheel, Vision PID & BaseStation .NET 8 (KRSBI) ~"
 category: SCADA
 year: "2025"
 authors: "Qhiran (Ketua Divisi IRIS 2025), Tim Divisi KRSBI Beroda SCADA & Divisi IRIS Robotech Tadulako"
