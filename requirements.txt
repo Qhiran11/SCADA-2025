@@ -1,0 +1,23 @@
+# ==============================================================================
+# Python Dependencies — SCADA (KRSBI Beroda) | ROBOTECH TADULAKO 2025
+# Target Environment: Python 3.10 – 3.12 (Windows / Linux Onboard PC)
+# ==============================================================================
+
+# --- Core Vision, PID & Serial Control (_Program 2025 & Python/Kamera V1-V2) ---
+opencv-python>=4.11.0
+numpy>=1.26.0
+imutils>=0.5.4
+pyserial>=3.5
+simple-pid>=2.0.1
+keyboard>=0.13.5
+
+# --- Basestation Client & Gamepad Manual Control ---
+websockets>=12.0
+pygame>=2.6.0
+
+# --- Opsional: Eksperimen Deteksi Objek Deep Learning (Python/YOLO & Tensorflow.py) ---
+# Uncomment paket berikut jika menjalankan inferensi model YOLO (.pt / .onnx) atau TF Hub:
+# ultralytics>=8.3.0
+# onnxruntime>=1.18.0
+# tensorflow>=2.15.0
+# tensorflow-hub>=0.16.0

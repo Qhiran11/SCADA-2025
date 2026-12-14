@@ -1,0 +1,25 @@
+# EditorConfig — konsistensi format kode lintas VS Code, Visual Studio, PyCharm & Arduino IDE
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.{py,cs}]
+indent_style = space
+indent_size = 4
+
+[*.{ino,c,cpp,h,hpp,java,pde,json,yml,yaml,xml,csproj,html,css}]
+indent_style = space
+indent_size = 2
+
+[*.md]
+trim_trailing_whitespace = false
+
+[*.MD]
+trim_trailing_whitespace = false
+
+[*.{bat,cmd,ps1,sln}]
+end_of_line = crlf

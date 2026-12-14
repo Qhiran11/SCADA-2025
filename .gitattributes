@@ -1,0 +1,75 @@
+# ==============================================================================
+# .gitattributes — SCADA (KRSBI Beroda) | ROBOTECH TADULAKO & DIVISI IRIS 2025
+# ==============================================================================
+
+# Normalisasi line ending otomatis untuk file teks lintas OS
+* text=auto
+
+# ------------------------------------------------------------------------------
+# Source Code & Dokumentasi (LF)
+# ------------------------------------------------------------------------------
+*.py text eol=lf
+*.ino text eol=lf linguist-language=C++
+*.c text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.hpp text eol=lf
+*.cs text eol=lf
+*.csproj text eol=lf
+*.sln text eol=crlf
+*.java text eol=lf
+*.pde text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.json text eol=lf
+*.xml text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.md text eol=lf
+*.MD text eol=lf
+*.txt text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+.editorconfig text eol=lf
+LICENSE text eol=lf
+
+# Script khusus Windows (CRLF)
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# ------------------------------------------------------------------------------
+# File Biner
+# ------------------------------------------------------------------------------
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.tga binary
+*.ttf binary
+*.vlw binary
+*.wav binary
+*.pdf binary
+*.resx binary
+
+# ------------------------------------------------------------------------------
+# Git LFS untuk Bobot Model AI, CAD 3D, Media & Binary Besar
+# ------------------------------------------------------------------------------
+*.pt filter=lfs diff=lfs merge=lfs -text
+*.onnx filter=lfs diff=lfs merge=lfs -text
+*.SLDASM filter=lfs diff=lfs merge=lfs -text
+*.SLDPRT filter=lfs diff=lfs merge=lfs -text
+*.STEP filter=lfs diff=lfs merge=lfs -text
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+*.exe filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.rar filter=lfs diff=lfs merge=lfs -text
+
+# ------------------------------------------------------------------------------
+# Pengaturan GitHub Linguist (agar statistik bahasa mencerminkan kode inti 2025)
+# ------------------------------------------------------------------------------
+Program Lama/** linguist-vendored
+Basestation HOST/RefBox-2.2/** linguist-vendored
+Basestation HOST/Basetation_Fix/** linguist-vendored

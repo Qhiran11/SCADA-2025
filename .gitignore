@@ -1,0 +1,123 @@
+# ==============================================================================
+# .gitignore — SCADA (KRSBI Beroda) | ROBOTECH TADULAKO & DIVISI IRIS 2025
+# Multi-stack: Python (Vision/PID) + C#/.NET 8 (BaseStation) + Arduino + RefBox
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# Python Virtual Environments & Bytecode
+# (Mengecualikan Python/tf_env/ dan _Program 2025/Python Proses */.venv/)
+# ------------------------------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+tf_env/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ------------------------------------------------------------------------------
+# C# / .NET 8 / Visual Studio (Basestation HOST/BaseStation)
+# (Menghindari ~350 MB artefak kompilasi bin/ & obj/)
+# ------------------------------------------------------------------------------
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.pdb
+*.cache
+*.resources
+*.nupkg
+*.snupkg
+*.BuildWithSkipAnalyzers
+*.Up2Date
+*.FileListAbsolute.txt
+project.assets.json
+project.nuget.cache
+
+# ------------------------------------------------------------------------------
+# Java / Processing / RefBox Build Outputs & Bundled JRE
+# (Menghindari ~150 MB JRE bawaan di Basestation HOST/Basetation_Fix/java/)
+# ------------------------------------------------------------------------------
+build/
+dist/
+*.class
+*.jar
+**/java/
+**/mslrb2015/data/logs/
+
+# ------------------------------------------------------------------------------
+# Compiled Executables, Shared Libraries & Large Archives
+# Catatan: Distribusikan executable rilis (BaseStation, RefBox) via GitHub Releases.
+# ------------------------------------------------------------------------------
+*.exe
+*.dll
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# ------------------------------------------------------------------------------
+# Arduino Build Artifacts
+# ------------------------------------------------------------------------------
+*.elf
+*.hex
+*.eep
+*.map
+*.o
+*.d
+*.lss
+*.sym
+.arduino/
+
+# ------------------------------------------------------------------------------
+# KiCad Temporary & Backup Files
+# ------------------------------------------------------------------------------
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+fp-info-cache
+*.lck
+
+# ------------------------------------------------------------------------------
+# IDE, Editor & Code Runner Temporary Files
+# ------------------------------------------------------------------------------
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+tempCodeRunnerFile.*
+*.log
+*.tmp
+*.bak
+
+# ------------------------------------------------------------------------------
+# OS Metadata Files (Windows / macOS / Linux)
+# ------------------------------------------------------------------------------
+desktop.ini
+Desktop.ini
+Thumbs.db
+ehthumbs.db
+*.lnk
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# ------------------------------------------------------------------------------
+# Environment Variables & Local Secrets
+# ------------------------------------------------------------------------------
+.env
+.env.*
+!.env.example

@@ -1,0 +1,44 @@
+{
+	"type": "MSLRBCONF",
+	"description": "MSL RefBox configuration file",
+	"networking":
+	{
+		"scoreClientsUpdatePeriod_ms": 50,
+		"scoreClientsList": [
+			{
+				"ip": "127.0.0.1",
+				"port": 12345
+			}
+		],
+		"basestationServerPort": 28097,
+		"enableRemote": false
+	},
+	"rules":
+	{
+		"repairPenalty_ms": 20000,
+		"doubleYellowPenalty_ms": 90000,
+		"setPieceMaxTime_ms": 7000,
+		"substitutionMaxTime_ms": 20000
+	},
+	"appearance":
+	{
+		"robotPlayColor": "#E8FFD8",
+		"robotRepairColor": "#24287B",
+		"robotYellowCardColor": "#FEFF0F",
+		"robotDoubleYellowCardColor": "#707000",
+		"robotRedCardColor": "#FF0000",
+		"defaultLeftTeamShortName": "TeamA",
+		"defaultLeftTeamLongName": "TeamA Disconnected",
+		"defaultLeftTeam": "TeamA Disconnected",
+		"defaultLeftTeamColor": "#007BA7",
+		"defaultRightTeamShortName": "TeamB",
+		"defaultRightTeamLongName": "TeamB Disconnected",
+		"defaultRightTeam": "TeamB Disconnected",
+		"defaultRightTeamColor": "#C240BC"
+	},
+	"sounds":
+	{
+		"maxSetPieceTime": "elevator-ding.wav"
+	}
+}
+
